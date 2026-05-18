@@ -1,0 +1,15 @@
+hello hi this si yes
+## comment
+hmm yes
+#paste "stdframework.txt"
+three line comment:
+##[[ kewl
+    wowee!
+remove me!]]##
+end comment
+more content
+##[[comment more tyes!!!]]##
+var p: *sint64
+var q: *sint64
+(if 1 then p else q)*=a<=b
+c<=>d

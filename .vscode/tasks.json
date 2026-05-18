@@ -1,0 +1,71 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"type": "cppbuild",
+			"label": "C/C++: g++.exe build active file",
+			"command": "C:/mingw64/bin/g++.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe"
+			],
+			"options": {
+				"cwd": "C:/mingw64/bin"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build",
+			"detail": "compiler: C:/mingw64/bin/g++.exe"
+		},
+		{
+			"type": "shell",
+			"label": "run lua",
+			"command": "C:/LuaJIT/src/luajit.exe",
+			"args": [
+				"${file}"
+			],
+			"options": {
+				"cwd": "C:/LuaJIT/src"
+			},
+			"group": "build",
+			"detail": "LuaJIT"
+		},
+		{
+			"type": "shell",
+			"label": "run LÖVE2D",
+			"command": "C:/Program Files/LÖVE2D/love.exe",
+			"args": [
+				"${fileDirname}"
+			],
+			"options": {
+				"cwd": "C:/Program Files/LÖVE2D"
+			},
+			"group": "build",
+			"detail": "LÖVE2D"
+		},
+		{
+			"type": "cppbuild",
+			"label": "working buld",
+			"command": "C:/mingw64/bin/g++.exe",
+			"args": [
+				"-fdiagnostics-color=always",
+				"-g",
+				"${file}",
+				"-o",
+				"${fileDirname}\\${fileBasenameNoExtension}.exe"
+			],
+			"options": {
+				"cwd": "C:/mingw64/bin"
+			},
+			"problemMatcher": [
+				"$gcc"
+			],
+			"group": "build",
+			"detail": "compiler: C:/mingw64/bin/g++.exe"
+		}
+	]
+}
